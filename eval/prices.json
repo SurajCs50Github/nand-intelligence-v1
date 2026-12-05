@@ -1,0 +1,4 @@
+{
+  "_about": "NAND is local-only: every request goes to llama-server on this computer, so API cost is $0; its real cost shows up as GPU energy (Wh) in the reports. Kept for comparing against cloud runs from the project's earlier phase (US dollars per 1M tokens; null = unknown).",
+  "local": {"input": 0, "cached_input": 0, "output": 0}
+}

@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Machine-specific settings, written on first run
+nand_local.json
+scenes.json
+
+# Model files are large downloads and are never committed
+models/
+*.gguf
+
+# Private usage data: the raw usage diary and raw eval records (window titles, commands)
+docs/usage/usage-log.jsonl
+eval/results/*/runs.jsonl
+
+# Secrets
+.env
+*.key
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db

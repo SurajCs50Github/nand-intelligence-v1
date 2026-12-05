@@ -1,0 +1,16 @@
+{
+  "good night": [
+    "switch to dark mode",
+    "set the volume to 5",
+    "set power mode to efficiency",
+    "say: good night"
+  ],
+  "study time": [
+    "focus mode for 25 minutes, closing WhatsApp and Spotify if they are open",
+    "say: study mode on, good luck"
+  ],
+  "demo finale": [
+    "make my laptop feel like a rainy night in Tokyo",
+    "say: this is NAND Intelligence. One sentence, the whole machine."
+  ]
+}

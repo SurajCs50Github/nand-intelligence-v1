@@ -1,0 +1,7 @@
+{
+  "models": ["local"],
+  "repeats": 3,
+  "test_contact": "",
+  "gpu_sample_interval_s": 0.5,
+  "pause_between_tasks_s": 1.5
+}

@@ -1,0 +1,28 @@
+{
+  "models": [
+    "local"
+  ],
+  "repeats": 1,
+  "tasks": [
+    "B04-time",
+    "B05-open-notepad",
+    "B11-notepad-haiku",
+    "B12-notepad-two-turns",
+    "A16-presenting",
+    "A22-browser-read"
+  ],
+  "skipped": [],
+  "gpu": {
+    "gpu_w": 6.01,
+    "gpu_mem_mib": 0.0,
+    "gpu_util": 0.0,
+    "gpu_c": 43.0
+  },
+  "machine_state_before": {
+    "theme": "dark",
+    "volume": 22,
+    "muted": true,
+    "power": "efficiency",
+    "icons": true
+  }
+}
