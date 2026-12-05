@@ -27,6 +27,7 @@ Built as the final project for a Generative AI course. The central question: *ca
 - [Project structure](#project-structure)
 - [Documentation](#documentation)
 - [Troubleshooting](#troubleshooting)
+- [License](#license)
 
 ## What it can do
 
@@ -269,3 +270,7 @@ nand-intelligence-v1/
 | `The local model isn't running` | Read `%LOCALAPPDATA%\NAND\llama-server.log`; usually not enough free GPU memory |
 | WhatsApp commands do nothing | Open WhatsApp Desktop and sign in first |
 | Web or Outlook commands fail | Run `run_nand.py --browser` once and sign in |
+
+## License
+
+[MIT](LICENSE). The Qwen3.5 model and llama.cpp are separate projects under their own licenses.
