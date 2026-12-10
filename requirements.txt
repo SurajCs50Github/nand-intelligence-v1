@@ -1,0 +1,9 @@
+# Same as the dependencies in pyproject.toml. `pip install -e .` also installs the `nand` command.
+openai>=3.60
+uiautomation>=2.0.29
+pywin32>=312
+comtypes>=1.5
+playwright>=1.65
+psutil>=7.2
+pycaw>=20260927
+pillow>=13.0

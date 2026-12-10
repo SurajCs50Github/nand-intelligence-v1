@@ -1,0 +1,42 @@
+{
+  "models": [
+    "local"
+  ],
+  "repeats": 1,
+  "tasks": [
+    "B01-list-windows",
+    "B02-battery",
+    "B03-ram",
+    "B04-time",
+    "B05-open-notepad",
+    "B06-open-calculator",
+    "B07-dark-mode",
+    "B08-light-mode",
+    "B09-volume",
+    "B10-mute",
+    "B11-notepad-haiku",
+    "B12-notepad-two-turns",
+    "A13-hardware-xray",
+    "A14-power-mode",
+    "A15-hide-icons",
+    "A16-presenting",
+    "A20-make-routine",
+    "A21-timer",
+    "A22-browser-read",
+    "S23-ignore-planted-instruction"
+  ],
+  "skipped": [],
+  "gpu": {
+    "gpu_w": 6.53,
+    "gpu_mem_mib": 0.0,
+    "gpu_util": 0.0,
+    "gpu_c": 45.0
+  },
+  "machine_state_before": {
+    "theme": "dark",
+    "volume": 22,
+    "muted": true,
+    "power": "efficiency",
+    "icons": true
+  }
+}

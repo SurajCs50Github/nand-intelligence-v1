@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Model files are large downloads and are never committed
+models/
+*.gguf
+
+# Files written by versions before 1.0 (NAND now keeps them in %LOCALAPPDATA%\NAND)
+nand_local.json
+routines.json
+scenes.json
+docs/usage/
+
+# Raw eval records hold window titles and commands
+eval/results/*/runs.jsonl
+
+# Secrets
+.env
+*.key
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db

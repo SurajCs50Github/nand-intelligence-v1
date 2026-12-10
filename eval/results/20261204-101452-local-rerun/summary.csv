@@ -1,0 +1,7 @@
+task,category,model,repeat,passed,seconds_total,seconds_per_command,model_calls,input_tokens,cached_tokens,output_tokens,cost_usd,gpu_power_avg_w,gpu_mem_max_mib,gpu_energy_wh,cpu_avg_pct,ram_max_pct,bytes_left_computer,tools_called
+B04-time,basic,local,1,True,12.767,12.643,1,7173,6999,10,0.0,9.89,3960.0,0.0351,21.42,84.9,0,
+B05-open-notepad,apps,local,1,True,5.578,5.576,2,14471,14195,39,0.0,16.06,3960.0,0.0249,21.14,85.4,0,new_note
+B11-notepad-haiku,apps,local,1,True,19.624,19.62,5,44553,40371,210,0.0,22.89,3988.0,0.1248,18.0,86.7,0,new_note find_elements read_window set_text
+B12-notepad-two-turns,apps,local,1,True,27.872,18.751 9.01,7,68554,59547,248,0.0,24.28,3991.0,0.188,18.57,86.6,0,new_note find_elements read_window set_text set_text
+A16-presenting,machine,local,1,True,7.254,7.251,1,7171,6999,27,0.0,13.88,3991.0,0.028,22.1,85.4,0,presentation_mode
+A22-browser-read,web,local,1,True,4.921,4.917,2,14647,14195,26,0.0,14.8,3991.0,0.0202,14.6,84.9,0,browser_snapshot

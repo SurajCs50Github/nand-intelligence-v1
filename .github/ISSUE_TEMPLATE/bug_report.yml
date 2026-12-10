@@ -1,0 +1,32 @@
+name: Bug report
+description: Something NAND did wrong, or failed to do
+labels: [bug]
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: What you typed into NAND, and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened
+      description: NAND's reply and what changed on screen. Remove anything private.
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Local (Qwen3.5 4B), --openai, or your own server and model name.
+  - type: input
+    id: system
+    attributes:
+      label: Windows version, Python version, GPU
+  - type: textarea
+    id: check
+    attributes:
+      label: Output of `nand --check`
+      render: text

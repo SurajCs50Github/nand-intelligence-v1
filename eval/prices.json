@@ -1,0 +1,4 @@
+{
+  "_about": "US dollars per 1M tokens for each model name in eval/config.json (null = unknown). The local model costs $0; its real cost shows up as GPU energy (Wh) in the reports.",
+  "local": {"input": 0, "cached_input": 0, "output": 0}
+}
